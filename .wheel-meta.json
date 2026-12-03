@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1084,
+  "structure": "umbrella",
+  "slug": "sydneytrees-104",
+  "project": "tree-services-sydney-what-to-expect-744afb090b12de35e088ff21b5b",
+  "parent_t1_ref": "sydneytrees-151",
+  "node_role": "feeder",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney what to expect",
+  "intended_url": "https://aumedia.neocities.org/tree-services-sydney-what-to-expect-744afb090b12de35e088ff21b5b/",
+  "tier": "T2",
+  "writeback_nonce": "135178262883c17b",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/sydneytrees-151/",
+      "anchor": "https://sitesau.github.io/sydneytrees-151/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
